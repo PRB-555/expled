@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --expled-bg: #FFF5E1;
+  --expled-accent: #FF6969;
+  --expled-accent-dark: #C80036;
+  --expled-ink: #0C1844;
+}
+
+/* small custom utilities */
+.card {
+  @apply bg-white rounded-xl2 shadow-md border border-gray-100;
+}
+
+.btn-primary {
+  /* FIX: Use defined root variables, not tailwind internal vars */
+  background: linear-gradient(90deg, var(--expled-accent), var(--expled-accent-dark));
+  color: white;
+  transition: transform 0.1s ease;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
